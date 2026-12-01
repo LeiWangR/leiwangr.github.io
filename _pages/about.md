@@ -63,7 +63,7 @@ I personally do not have any news; the most exciting updates are coming from my 
 
 <div style="max-height: 360px; overflow-y: auto; border: 1px solid #ddd; padding: 10px;">
 <ul>
-  <li>01/12/2026: One paper has been accepted at <strong>AAAI 2027</strong>. Congratulations to <font color="blue">Jingxi Zhang</font>!</li>
+  <li>01/12/2026: One paper has been accepted at <strong>AAAI 2027</strong> (13.2% acceptance rate). Congratulations to <font color="blue">Jingxi Zhang</font>!</li>
   <li>25/11/2026: One paper has been accepted for the AAAI-27 Journal Track.</li>
   <li>16/11/2026: An author-corrected version (October 2026) of <em>Graph Your Own Prompt</em> (NeurIPS 2025) was released.</li>
   <li>15/10/2026: One paper has been accepted at <strong>WACV 2027</strong> Algorithms Track. Congratulations to <font color="blue">Wangshu Cai</font>!</li>
