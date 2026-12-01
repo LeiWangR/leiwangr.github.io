@@ -36,7 +36,7 @@ As part of my role at Griffith University, specifically through the TIME@ARC Hub
   * [Syuan-Hao Li](https://hibana2077.com/) (1 x <font color="red">WWW Companion'26</font>, 3 x <strong>arXiv preprint</strong>), ARC Research Hub internal research project (co-supervised with [Prof. Yongsheng Gao](https://experts.griffith.edu.au/19112-yongsheng-gao)),  *Bachelor Student*@National Taitung University, 2025/06/05 – <font color="blue">present</font>
 
 * On-site PhD candidates:
-  * [Jingxi Zhang](https://scholar.google.com/citations?user=w-ck4k4AAAAJ&hl=en), *Doctoral candidate*@Griffith, 2026/10/12 – <font color="blue">present</font>
+  * [Jingxi Zhang](https://scholar.google.com/citations?user=w-ck4k4AAAAJ&hl=en)(1 x <font color="red"><strong>AAAI'27</strong></font>), *Doctoral candidate*@Griffith, 2026/10/12 – <font color="blue">present</font>
   * [Xi Zhou](https://scholar.google.com/citations?user=lhjKFmsAAAAJ&hl=en), *Doctoral candidate*@Griffith, 2026/10/05 – <font color="blue">present</font>
   * [Xu Han](https://scholar.google.com/citations?user=ZtxlPc0AAAAJ&hl=en) (1 x <strong>arXiv preprint</strong>), *Doctoral candidate*@Griffith, 2026/08/28 – <font color="blue">present</font>
   * [Wangshu Cai](https://scholar.google.com/citations?user=MRG0wLIAAAAJ&hl=en) (1 x <font color="red"><strong>WACV'27</strong></font>), *Doctoral candidate*@Griffith, 2026/03/25 – <font color="blue">present</font>
