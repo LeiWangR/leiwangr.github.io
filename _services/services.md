@@ -142,7 +142,7 @@ I regularly review technical papers for the following journals, conferences & wo
     School of Information and Electronic Engineering (School of Integrated Circuit Science and Engineering)<br>
     East China Normal University<br>
     Shanghai, China</td>
-    <td>Programme of the Sub-Forum of the 12th International Forum for Young Scientists and Scholars</td>
+    <td>The 12th International Forum for Young Scientists and Scholars</td>
     <td>3 Dec 2026</td>
   </tr>
   <tr>
