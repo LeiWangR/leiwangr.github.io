@@ -139,10 +139,10 @@ I regularly review technical papers for the following journals, conferences & wo
   <tr>
     <td>Structured Representation Learning for Dynamic Visual Understanding</td>
     <td>
-    School of Information and Electronic Engineering (School of Integrated Circuit Science and Engineering)<br>
+    School of Information and Electronic Engineering<br>
     East China Normal University<br>
     Shanghai, China</td>
-    <td>The 12th International Forum for Young Scientists and Scholars</td>
+    <td>The 12th (2026) International Young Scientists (Scholars) Forum of East China Normal University</td>
     <td>3 Dec 2026</td>
   </tr>
   <tr>
