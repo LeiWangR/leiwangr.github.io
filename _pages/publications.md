@@ -627,6 +627,22 @@ Please note that arXiv papers have not been peer-reviewed and should be consider
 <table id="gsc_a_t">
 	<tbody id="gsc_a_b">
 		<tr class="gsc_a_tr">
+			<td class="gsc_a_t"><a href="https://arxiv.org/pdf/2611.39487"><strong><span class="gsc_a_at">Guessing or Looking? Visual Evidence Tracing and Anchoring for Whole-Slide Pathology VLMs</span></strong></a>
+				<div class="gs_gray">Z Chen, W Chen, S Liang, <strong>L Wang</strong>, L Yang, Z Wang, K Yuan, S Lai, J Sheng, L Li, Y Yue</div>
+				<div class="gs_gray">arXiv preprint arXiv:2611.39487</div>
+			</td>
+			<td class="gsc_a_c">Research report.</td>
+			<td class="gsc_a_y"><span class="gsc_a_h gsc_a_hc gs_ibl">2026</span></td>
+		</tr>
+		<tr class="gsc_a_tr">
+			<td class="gsc_a_t"><a href="https://arxiv.org/pdf/2611.39480"><strong><span class="gsc_a_at">Say It Differently, Move the Same: Trustworthy Motion Generation for Language-Driven Humanoids</span></strong></a>
+				<div class="gs_gray">W Chen, Z Chen, H Chu, S Liang, <strong>L Wang</strong>, S Gao, J Song, S Li, X Wang, L Yang, B Tian, J Wu, S Lai, Y Yue</div>
+				<div class="gs_gray">arXiv preprint arXiv:2611.39480</div>
+			</td>
+			<td class="gsc_a_c">Research report.</td>
+			<td class="gsc_a_y"><span class="gsc_a_h gsc_a_hc gs_ibl">2026</span></td>
+		</tr>
+		<tr class="gsc_a_tr">
 			<td class="gsc_a_t"><a href="https://arxiv.org/pdf/2611.25575"><strong><span class="gsc_a_at">Trajectory-Calibrated Merging of Embodied Policies</span></strong></a>
 				<div class="gs_gray">W Chen, H Jin, L Yang, J Song, S Liang, <strong>L Wang</strong>, J Zhu, K Wang, Z Jin, H Jia, H Chu, S Lai, X Wang, Y Yue</div>
 				<div class="gs_gray">arXiv preprint arXiv:2611.25575</div>
