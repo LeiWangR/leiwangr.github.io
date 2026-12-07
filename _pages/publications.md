@@ -627,6 +627,14 @@ Please note that arXiv papers have not been peer-reviewed and should be consider
 <table id="gsc_a_t">
 	<tbody id="gsc_a_b">
 		<tr class="gsc_a_tr">
+			<td class="gsc_a_t"><a href="https://arxiv.org/pdf/2612.06478"><strong><span class="gsc_a_at">O-JAT: Object-centric Reasoning-Action-Observation Joint Agentic Training for Video Understanding</span></strong></a>
+				<div class="gs_gray">Q Long, Z Rong, M Yuan, Y Zhao, <strong>L Wang</strong>, Y Liu, M Xu</div>
+				<div class="gs_gray">arXiv preprint arXiv:2612.06478</div>
+			</td>
+			<td class="gsc_a_c">Research report. [<a href="https://o-jat.github.io/" style="color:#000000;">Project website</a>][<a href="https://github.com/o-jat/O-JAT" style="color:#000000;">Code</a>]</td>
+			<td class="gsc_a_y"><span class="gsc_a_h gsc_a_hc gs_ibl">2026</span></td>
+		</tr>
+		<tr class="gsc_a_tr">
 			<td class="gsc_a_t"><a href="https://arxiv.org/pdf/2611.39487"><strong><span class="gsc_a_at">Guessing or Looking? Visual Evidence Tracing and Anchoring for Whole-Slide Pathology VLMs</span></strong></a>
 				<div class="gs_gray">Z Chen, W Chen, S Liang, <strong>L Wang</strong>, L Yang, Z Wang, K Yuan, S Lai, J Sheng, L Li, Y Yue</div>
 				<div class="gs_gray">arXiv preprint arXiv:2611.39487</div>
