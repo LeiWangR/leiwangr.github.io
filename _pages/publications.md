@@ -158,7 +158,7 @@ Conference rankings follow the [CORE 2023](https://portal.core.edu.au/conf-ranks
 <table id="gsc_a_t">
 	<tbody id="gsc_a_b">
 		<tr class="gsc_a_tr">
-			<td class="gsc_a_t"><a href=""><strong><span class="gsc_a_at">Motion Prior Conditioning for Visual Trajectory Forecasting</span></strong></a>
+			<td class="gsc_a_t"><a href="https://arxiv.org/pdf/2612.11311"><strong><span class="gsc_a_at">Motion Prior Conditioning for Visual Trajectory Forecasting</span></strong></a>
 				<div class="gs_gray">J Zhang*, <strong>L Wang</strong>*, Y Gao, J Zhou</div>
 				<div class="gs_gray">AAAI Conference on Artificial Intelligence (<strong>AAAI</strong>)</div>
 			</td>
