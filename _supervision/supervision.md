@@ -36,7 +36,7 @@ As part of my role at Griffith University, specifically through the TIME@ARC Hub
   * [Syuan-Hao Li](https://hibana2077.com/) (1 x <font color="red"><strong>Artificial Intelligence Review</strong></font>, 1 x <font color="red">WWW Companion'26</font>, 2 x <strong>arXiv preprint</strong>), ARC Research Hub internal research project (co-supervised with [Prof. Yongsheng Gao](https://experts.griffith.edu.au/19112-yongsheng-gao)),  *Bachelor Student*@National Taitung University, 2025/06/05 – <font color="blue">present</font>
 
 * On-site PhD candidates:
-  * [Jingxi Zhang](https://scholar.google.com/citations?user=w-ck4k4AAAAJ&hl=en)(1 x <font color="red"><strong>AAAI'27</strong></font>), *Doctoral candidate*@Griffith, 2026/10/12 – <font color="blue">present</font>
+  * [Jingxi Zhang](https://scholar.google.com/citations?user=w-ck4k4AAAAJ&hl=en)(1 x <font color="red"><strong>AAAI'27</strong></font>, recipient of the <font color="red"><strong>AAAI-27 Student Scholar & Volunteer</strong></font>), *Doctoral candidate*@Griffith, 2026/10/12 – <font color="blue">present</font>
   * [Xi Zhou](https://scholar.google.com/citations?user=lhjKFmsAAAAJ&hl=en), *Doctoral candidate*@Griffith, 2026/10/05 – <font color="blue">present</font>
   * [Xu Han](https://scholar.google.com/citations?user=ZtxlPc0AAAAJ&hl=en) (1 x <strong>arXiv preprint</strong>), *Doctoral candidate*@Griffith, 2026/08/28 – <font color="blue">present</font>
   * [Wangshu Cai](https://scholar.google.com/citations?user=MRG0wLIAAAAJ&hl=en) (1 x <font color="red"><strong>WACV'27</strong></font>), *Doctoral candidate*@Griffith, 2026/03/25 – <font color="blue">present</font>
@@ -56,7 +56,7 @@ I have successfully supervised more than ten final-year research students, inclu
 * Former research assistants (**primary supervision**, TIME@ARC Hub&Griffith):
   * Wenxiang Diao (1 x <font color="red"><strong>ICML'26 spotlight</strong></font>, 1 x <strong>arXiv preprint</strong>), Project title: *Ultra‑Fine‑Grained Visual Categorization*, *Master's Student*@UNSW Sydney, 2025/05/26 – 2025/11/25
   * Ankur Singh, Project title: *Adapting TrackNetV4 for Egocentric Vision*, *Bachelor Student*@ANU, 2025/10/08 – 2025/11/15
-  * [Xi Ding](https://darcyddx.github.io) (1 x <font color="red"><strong>ICLR'26</strong></font>, 1 x <font color="red"><strong>AAAI'26</strong></font>, 1 x <font color="red"><strong>NeurIPS'25</strong></font>, 1 x <strong>arXiv preprint</strong>), Project title: *When Features Reflect Predictions*, *Master's Student*@ANU, 2025/03/17 – 2025/11/16, <font color="blue">Research Internship at CMU (QS #52 globally)</font>
+  * [Xi Ding](https://darcyddx.github.io) (1 x <font color="red"><strong>ICLR'26</strong></font>, 1 x <font color="red"><strong>AAAI'26</strong></font>, 1 x <font color="red"><strong>NeurIPS'25</strong></font>, recipient of the <font color="red"><strong>NeurIPS 2025 Scholar Award</strong></font>, 1 x <strong>arXiv preprint</strong>), Project title: *When Features Reflect Predictions*, *Master's Student*@ANU, 2025/03/17 – 2025/11/16, <font color="blue">Research Internship at CMU (QS #52 globally)</font>
 
 * Former master's and honours students (**primary supervision**, TIME@ARC Hub&Griffith):
   * [Xi Ding](https://darcyddx.github.io) (2 x <font color="red">WWW Companion '25</font> including 1 <font color="red"><strong>Best Paper Award</strong></font>, 1 x <strong>arXiv preprint</strong>), Project title: *Do Language Models Understand Time?*, *Master's Student*@ANU, 2024/11/13 – 2025/03/17
