@@ -63,6 +63,7 @@ I personally do not have any news; the most exciting updates are coming from my 
 
 <div style="max-height: 360px; overflow-y: auto; border: 1px solid #ddd; padding: 10px;">
 <ul>
+  <li>15/12/2025: Congratulations to <font color="blue">Jingxi Zhang</font>, recipient of the AAAI-27 Student Scholar & Volunteer!</li>
   <li>06/12/2026: One paper has been accepted for publication in <strong>Artificial Intelligence Review</strong> (Impact Factor: 18.8). Congratulations to <font color="blue">Syuan-Hao Li</font>!</li>
   <li>01/12/2026: One paper has been accepted at <strong>AAAI 2027</strong> (13.2% acceptance rate). Congratulations to <font color="blue">Jingxi Zhang</font>!</li>
   <li>25/11/2026: One paper has been accepted for the AAAI-27 Journal Track.</li>
@@ -89,6 +90,7 @@ I personally do not have any news; the most exciting updates are coming from my 
   <li>11/11/2025: One paper has been accepted for the AAAI-26 Journal Track.</li>
   <li>09/11/2025: One workshop proposal entitled "<em>TIME 2026: 2nd International Workshop on Transformative Insights in Multi-faceted Evaluation</em>" has been accepted at The Web Conference (WWW 2026, A*) as a full-day workshop. <font color="blue">Syuan-Hao Li</font> (TIME@ARC Hub&Griffith) and <font color="blue">Zhicheng Zhang</font> (UNSW) have been appointed as TIME 2026 Workshop Coordinators.</li>
   <li>08/11/2025: One paper has been accepted at <strong>AAAI 2026</strong> (17.6% acceptance rate). Congratulations to <font color="blue">Xi Ding</font>!</li>
+  <li>11/10/2025: Congratulations to <font color="blue">Xi Ding</font>, recipient of the NeurIPS 2025 Scholar Award!</li> 
   <li>08/10/2025: Welcome <font color="blue">Ankur Singh</font> (ANU) to the ARC Research Hub at Griffith University as an ARC Hub Scholar in TIME Lab!</li>
   <li>05/10/2025: One paper has been accepted for publication in International Journal of Information Technology (BJIT). Congratulations to <font color="blue">Gennie Nguyen</font>!</li>
   <li>19/09/2025: <strong>Two</strong> papers have been accepted at <strong>NeurIPS 2025</strong> (24.52% acceptance rate). Congratulations to <font color="blue">Xi Ding</font> and Jiahao Ma!</li>
