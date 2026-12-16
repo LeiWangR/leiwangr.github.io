@@ -170,7 +170,7 @@ Conference rankings follow the [CORE 2023](https://portal.core.edu.au/conf-ranks
 				<div class="gs_gray">W Cai, J Zhou, <strong>L Wang</strong>$^\dagger$, MA Islam, X Han, K Paliwal </div>
 				<div class="gs_gray">Winter Conference on Applications of Computer Vision (<strong>WACV</strong>)</div>
 			</td>
-			<td class="gsc_a_c">Algorithms Track<br>[<font color="red"><strong>A</strong></font>]</td>
+			<td class="gsc_a_c">Algorithms Track<br>[<font color="red"><strong>A</strong>, oral</font>]</td>
 			<td class="gsc_a_y"><span class="gsc_a_h gsc_a_hc gs_ibl">2027</span></td>
 		</tr>
 		<tr class="gsc_a_tr">
