@@ -39,7 +39,7 @@ As part of my role at Griffith University, specifically through the TIME@ARC Hub
   * [Jingxi Zhang](https://scholar.google.com/citations?user=w-ck4k4AAAAJ&hl=en)(1 x <font color="red"><strong>AAAI'27</strong></font>, recipient of the <font color="red"><strong>AAAI-27 Student Scholar & Volunteer</strong></font>), *Doctoral candidate*@Griffith, 2026/10/12 – <font color="blue">present</font>
   * [Xi Zhou](https://scholar.google.com/citations?user=lhjKFmsAAAAJ&hl=en), *Doctoral candidate*@Griffith, 2026/10/05 – <font color="blue">present</font>
   * [Xu Han](https://scholar.google.com/citations?user=ZtxlPc0AAAAJ&hl=en) (1 x <strong>arXiv preprint</strong>), *Doctoral candidate*@Griffith, 2026/08/28 – <font color="blue">present</font>
-  * [Wangshu Cai](https://scholar.google.com/citations?user=MRG0wLIAAAAJ&hl=en) (1 x <font color="red"><strong>WACV'27</strong></font>), *Doctoral candidate*@Griffith, 2026/03/25 – <font color="blue">present</font>
+  * [Wangshu Cai](https://scholar.google.com/citations?user=MRG0wLIAAAAJ&hl=en) (1 x <font color="red"><strong>WACV'27</strong> oral</font>), *Doctoral candidate*@Griffith, 2026/03/25 – <font color="blue">present</font>
   * Rongchang Wang, Project title: *Appliance of vision-based action recognition in dental surgical training*, *Doctoral candidate*@Griffith, 2025/12/08 – <font color="blue">present</font>
   * [Edwin Kwadwo Tenagyei](https://scholar.google.de/citations?user=VoIFrp7h-tIC&hl=en) (1 x <font color="red"><strong>ECCV'26</strong></font>, 1 x <font color="red">WWW Companion'26 oral</font>, 1 x <strong>arXiv preprint</strong>), TIME Lab internal research project, *Doctoral candidate*@Griffith&ARC Hub, 2025/05/30 – <font color="blue">present</font>
 
@@ -71,7 +71,7 @@ I have successfully supervised more than ten final-year research students, inclu
  
 * Former master's, honours, and internship students (**primary supervision**, TIME@ANU):
   * Dexuan Ding (1 x <font color="red"><strong>ICLR'25</strong></font>), Thesis title: *LEGO Fusion: Robust Video Anomaly Detection*, *Bachelor of Advanced Computing (Honours)*, 2024/02/19 – 2024/10/25, <font color="blue">pathway to PhD candidature at Macquarie University (QS #138 globally, #11 in Australia)</font>
-  * [Qixiang Chen](https://q1xiangchen.github.io/) (1 x <font color="red"><strong>ACML'24</strong></font> <font color="red">oral</font>), Thesis title: *A Closer Look at Motions*, *Bachelor of Advanced Computing (Honours)*, 2024/02/19 – 2024/10/25 
+  * [Qixiang Chen](https://q1xiangchen.github.io/) (1 x <font color="red"><strong>ACML'24</strong> oral</font>), Thesis title: *A Closer Look at Motions*, *Bachelor of Advanced Computing (Honours)*, 2024/02/19 – 2024/10/25 
   * Huilin Chen (1 x <strong>arXiv preprint</strong>), Thesis title: *When Spatial meets Temporal in Action Recognition*, *Bachelor of Advanced Computing (Honours)*, 2024/02/19 – 2024/10/25, <font color="blue">PhD candidate at UTS (QS #96 globally, #9 in Australia)</font>
   * [Liyun Zhu](https://tom-roujiang.github.io/liyun_zhu/) (1 x <font color="red"><strong>NeurIPS'24</strong></font>), Thesis title: *Advancing Video Anomaly Detection*, *Master of Machine Learning and Computer Vision*, 2024/02/19 – 2024/10/25 
   * Jushang Qiu (1 x <font color="red">WWW Companion '25</font>), Thesis title: *A Practical Guide to Skeletons and Taylor-transformed Skeletons in Action Recognition*, *Master of Machine Learning and Computer Vision*, 2024/02/19 - 2024/10/25 
