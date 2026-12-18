@@ -89,6 +89,14 @@ S Anwar, T Gedeon, <strong>L Wang</strong>$^\dagger$, Z Qin</div>
 			<td class="gsc_a_c">(IJCV special issue on our ACCV'22)<br>[<font color="red"><strong>IF: 11.6</strong></font>] <br><a href="https://github.com/LeiWangR/JEANIE" style="color:#000000;"> Code</a>, Faster version: <a href="https://github.com/hibana2077/torchwarp" style="color:#000000;"> Torchwarp</a></td>
 			<td class="gsc_a_y"><span class="gsc_a_h gsc_a_hc gs_ibl">2024</span></td>
 		</tr>
+		<tr class="gsc_a_tr" style="background-color:#E5E4E2">
+			<td class="gsc_a_t"><a href="https://ieeexplore.ieee.org/document/9895208"><strong><span class="gsc_a_at">Fusing Higher-Order Features in Graph Neural Networks for Skeleton-Based Action Recognition</span></strong></a>
+				<div class="gs_gray">Z Qin, Y Liu, P Ji, D Kim, <strong>L Wang</strong>, B McKay, S Anwar, T Gedeon</div>
+				<div class="gs_gray">IEEE Transactions on Neural Networks and Learning Systems (<strong>TNNLS</strong>), 4783-4797</div>
+			</td>
+			<td class="gsc_a_c">[<strong><font color="red">IF: 10.2</font></strong>]<br><a href="https://github.com/harutatsuakiyama/Angular-Skeleton-Encoding" style="color:#000000;">Code</a></td>
+			<td class="gsc_a_y"><span class="gsc_a_h gsc_a_hc gs_ibl">2021</span></td>
+		</tr>
                 <tr class="gsc_a_tr" style="background-color:#E0FFFF">
 			<td class="gsc_a_t"><strong data-bind="text: title"><a href="https://ieeexplore.ieee.org/document/9521829">Tensor Representations for Action Recognition</a></strong>
 				<div class="gs_gray">P Koniusz,<strong> L Wang</strong>, A Cherian</div>
@@ -134,14 +142,6 @@ S Anwar, T Gedeon, <strong>L Wang</strong>$^\dagger$, Z Qin</div>
 			<td class="gsc_a_c">Final year master’s research project</td>
 			<td class="gsc_a_y"><span class="gsc_a_h gsc_a_hc gs_ibl">2025</span></td>
 		</tr>
-	<tr class="gsc_a_tr" style="background-color:#E5E4E2">
-			<td class="gsc_a_t"><a href="https://ieeexplore.ieee.org/document/9895208"><strong><span class="gsc_a_at">Fusing Higher-Order Features in Graph Neural Networks for Skeleton-Based Action Recognition</span></strong></a>
-				<div class="gs_gray">Z Qin, Y Liu, P Ji, D Kim, <strong>L Wang</strong>, B McKay, S Anwar, T Gedeon</div>
-				<div class="gs_gray">IEEE Transactions on Neural Networks and Learning Systems (<strong>TNNLS</strong>), 4783-4797</div>
-			</td>
-			<td class="gsc_a_c">[<strong><font color="red">IF: 10.2</font></strong>]<br><a href="https://github.com/harutatsuakiyama/Angular-Skeleton-Encoding" style="color:#000000;">Code</a></td>
-			<td class="gsc_a_y"><span class="gsc_a_h gsc_a_hc gs_ibl">2021</span></td>
-		</tr>
 	</tbody>
 </table>
 </details>
@@ -157,6 +157,22 @@ Conference rankings follow the [CORE 2023](https://portal.core.edu.au/conf-ranks
 
 <table id="gsc_a_t">
 	<tbody id="gsc_a_b">
+		<tr class="gsc_a_tr">
+			<td class="gsc_a_t"><a href="https://arxiv.org/pdf/2611.25575"><strong><span class="gsc_a_at">Trajectory-Calibrated Merging of Embodied Policies</span></strong></a>
+				<div class="gs_gray">W Chen, H Jin, L Yang, J Song, S Liang, <strong>L Wang</strong>, J Zhu, K Wang, Z Jin, H Jia, H Chu, S Lai, X Wang, Y Yue</div>
+				<div class="gs_gray">International Conference on Learning Representations (<strong>ICLR</strong>)</div>
+			</td>
+			<td class="gsc_a_c">[<font color="red"><strong>A*</strong></font>]<br><a href="https://github.com/velixjin/TCR-Merging" style="color:#000000;">Code</a>, <a href="https://velixjin.github.io/TCR-Merging/" style="color:#000000;">Project website</a></td>
+			<td class="gsc_a_y"><span class="gsc_a_h gsc_a_hc gs_ibl">2027</span></td>
+		</tr>
+		<tr class="gsc_a_tr">
+			<td class="gsc_a_t"><a href="https://arxiv.org/pdf/2609.33723"><strong><span class="gsc_a_at">GeoShrink: Accelerating Diffusion Transformers with Two Lines of Code</span></strong></a>
+				<div class="gs_gray">H Li, W Chen, S Liang, <strong>L Wang</strong>, B Tian, Y Yue</div>
+				<div class="gs_gray">International Conference on Learning Representations (<strong>ICLR</strong>)</div>
+			</td>
+			<td class="gsc_a_c">[<font color="red"><strong>A*</strong></font>]</td>
+			<td class="gsc_a_y"><span class="gsc_a_h gsc_a_hc gs_ibl">2027</span></td>
+		</tr>
 		<tr class="gsc_a_tr">
 			<td class="gsc_a_t"><a href="https://arxiv.org/pdf/2612.11311"><strong><span class="gsc_a_at">Motion Prior Conditioning for Visual Trajectory Forecasting</span></strong></a>
 				<div class="gs_gray">J Zhang*, <strong>L Wang</strong>*, Y Gao, J Zhou</div>
@@ -174,6 +190,38 @@ Conference rankings follow the [CORE 2023](https://portal.core.edu.au/conf-ranks
 			<td class="gsc_a_y"><span class="gsc_a_h gsc_a_hc gs_ibl">2027</span></td>
 		</tr>
 		<tr class="gsc_a_tr">
+			<td class="gsc_a_t"><a href="https://arxiv.org/abs/2604.23536"><strong><span class="gsc_a_at">Z$^2$-Sampling: Zero-Cost Zigzag Trajectories for Semantic Alignment in Diffusion Models</span></strong></a>
+				<div class="gs_gray">H Li, W Chen, S Liang, <strong>L Wang</strong>, K Yuan, Y Yue</div>
+				<div class="gs_gray">ACM Multimedia (<strong>ACM-MM</strong>)</div>
+			</td>
+			<td class="gsc_a_c">Main Track<br>[<font color="red"><strong>A*</strong></font>]</td>
+			<td class="gsc_a_y"><span class="gsc_a_h gsc_a_hc gs_ibl">2026</span></td>
+		</tr>
+		<tr class="gsc_a_tr">
+			<td class="gsc_a_t"><a href="https://arxiv.org/abs/2604.26503"><strong><span class="gsc_a_at">Delta Score Matters! Spatial Adaptive Multi Guidance in Diffusion Models</span></strong></a>
+				<div class="gs_gray">H Li*, W Chen*, <strong>L Wang</strong>, S Liang, B Tian, S Lai, Y Yue</div>
+				<div class="gs_gray">ACM Multimedia (<strong>ACM-MM</strong>)</div>
+			</td>
+			<td class="gsc_a_c">Brave New Ideas Track<br>[<font color="red"><strong>A*</strong>, oral</font>]</td>
+			<td class="gsc_a_y"><span class="gsc_a_h gsc_a_hc gs_ibl">2026</span></td>
+		</tr>
+		<tr class="gsc_a_tr">
+			<td class="gsc_a_t"><a href="https://arxiv.org/abs/2604.23540"><strong><span class="gsc_a_at">Oracle Noise: Faster Semantic Spherical Alignment for Interpretable Latent Optimization</span></strong></a>
+				<div class="gs_gray">H Li*, W Chen*, <strong>L Wang</strong>, S Liang, H Jia, Y Yue</div>
+				<div class="gs_gray">ACM Multimedia (<strong>ACM-MM</strong>)</div>
+			</td>
+			<td class="gsc_a_c">Brave New Ideas Track<br>[<font color="red"><strong>A*</strong></font>]</td>
+			<td class="gsc_a_y"><span class="gsc_a_h gsc_a_hc gs_ibl">2026</span></td>
+		</tr>
+		<tr class="gsc_a_tr" style="background-color:#E5E4E2">
+			<td class="gsc_a_t"><a href="https://arxiv.org/pdf/2501.18232"><strong><span class="gsc_a_at">Free-T2M: Frequency-Aware Coarse-to-Fine Text-to-Motion Generation</span></strong></a>
+				<div class="gs_gray">W Chen, H Jia, S Lai, <strong>L Wang</strong>, P Yin, S Liang, Y Lin, H Xiao, L Hu, Y Yue</div>
+				<div class="gs_gray">ACM Multimedia (<strong>ACM-MM</strong>)</div>
+			</td>
+			<td class="gsc_a_c">Brave New Ideas Track<br>[<font color="red"><strong>A*</strong></font>]<br><a href="https://github.com/Hxxxz0/Free-T2m" style="color:#000000;">Code</a></td>
+			<td class="gsc_a_y"><span class="gsc_a_h gsc_a_hc gs_ibl">2026</span></td>
+		</tr>
+		<tr class="gsc_a_tr">
 			<td class="gsc_a_t"><a href="https://arxiv.org/pdf/2606.22383"><strong><span class="gsc_a_at">Structured Hyperedge Adaptation for Parameter-Efficient Fine-Tuning of Vision Transformers</span></strong></a>
 				<div class="gs_gray">EK Tenagyei*, <strong>L Wang</strong>*, UE Akpudo, J Zhou, Y Gao</div>
 				<div class="gs_gray">European Conference on Computer Vision (<strong>ECCV</strong>)</div>
@@ -182,11 +230,27 @@ Conference rankings follow the [CORE 2023](https://portal.core.edu.au/conf-ranks
 			<td class="gsc_a_y"><span class="gsc_a_h gsc_a_hc gs_ibl">2026</span></td>
 		</tr>
 		<tr class="gsc_a_tr">
+			<td class="gsc_a_t"><a href="https://arxiv.org/pdf/2607.18142"><strong><span class="gsc_a_at">O-VAD: Industrial Video Anomaly Detection through Object-Centric Tracking and Reasoning</span></strong></a>
+				<div class="gs_gray">M Yuan, Q Long, Q Wu, Z Li, Y Zhao, <strong>L Wang</strong>, Y Liu, M Xu</div>
+				<div class="gs_gray">European Conference on Computer Vision (<strong>ECCV</strong>)</div>
+			</td>
+			<td class="gsc_a_c">[<font color="red"><strong>A*</strong></font>]<br><a href="https://github.com/o-vad/O-VAD" style="color:#000000;">Code</a>, <a href="https://o-vad.github.io" style="color:#000000;">Project website</a>, <a href="https://leiwangr.github.io/files/eccv26-ovad.png" style="color:#000000;">Poster</a>, <a href="https://youtu.be/ov-dP6VvkUo" style="color:#000000;">Video</a></td>
+			<td class="gsc_a_y"><span class="gsc_a_h gsc_a_hc gs_ibl">2026</span></td>
+		</tr>
+		<tr class="gsc_a_tr">
 			<td class="gsc_a_t"><a href="https://arxiv.org/pdf/2605.08651"><strong><span class="gsc_a_at">Privacy-Aware Video Anomaly Detection through Orthogonal Subspace Projection</span></strong></a>
 				<div class="gs_gray"><strong>L Wang</strong>, W Diao, A Busch, J Zhou, Y Gao</div>
 				<div class="gs_gray">International Conference on Machine Learning (<strong>ICML</strong>)</div>
 			</td>
 			<td class="gsc_a_c">[<font color="red"><strong>A*</strong>, spotlight, <br>oral, 2.64% acceptance rate</font>]<br><a href="https://github.com/Wenxiang-Diao/Privacy-Aware-VAD" style="color:#000000;">Code</a>, <a href="https://leiwangr.github.io/files/icml26-slides.pdf" style="color:#000000;">Slides</a>, <a href="https://leiwangr.github.io/files/icml26_poster.pdf" style="color:#000000;">Poster</a></td>
+			<td class="gsc_a_y"><span class="gsc_a_h gsc_a_hc gs_ibl">2026</span></td>
+		</tr>
+		<tr class="gsc_a_tr">
+			<td class="gsc_a_t"><a href="https://arxiv.org/pdf/2605.20780"><strong><span class="gsc_a_at">Learning to Think in Physics: Breaking Shortcut Learning in Scientific Diffusion via Representation Alignment</span></strong></a>
+				<div class="gs_gray">H Jia, P Yin, W Chen, S Liang, <strong>L Wang</strong>, B Tian, X Wang, N Jia, Y Yue</div>
+				<div class="gs_gray">International Conference on Machine Learning (<strong>ICML</strong>)</div>
+			</td>
+			<td class="gsc_a_c">[<font color="red"><strong>A*</strong></font>]<br><a href="https://github.com/Hxxxz0/REPA-P" style="color:#000000;">Code</a></td>
 			<td class="gsc_a_y"><span class="gsc_a_h gsc_a_hc gs_ibl">2026</span></td>
 		</tr>
 		<tr class="gsc_a_tr">
@@ -214,11 +278,35 @@ Conference rankings follow the [CORE 2023](https://portal.core.edu.au/conf-ranks
 			<td class="gsc_a_y"><span class="gsc_a_h gsc_a_hc gs_ibl">2025</span></td>
 		</tr>
 		<tr class="gsc_a_tr">
+			<td class="gsc_a_t"><a href="https://arxiv.org/pdf/2506.23863"><strong><span class="gsc_a_at">Puzzles: Unbounded Video-Depth Augmentation for Scalable End-to-End 3D Reconstruction</span></strong></a>
+				<div class="gs_gray">J Ma, <strong>L Wang</strong>, M Liu, D Ahmedt-Aristizabal, C Nguyen</div>
+				<div class="gs_gray">Advances in Neural Information Processing Systems (<strong>NeurIPS</strong>)</div>
+			</td>
+			<td class="gsc_a_c">[<font color="red"><strong>A*</strong></font>]<br><a href="https://github.com/Jiahao-Ma/puzzles-code" style="color:#000000;">Code</a>, <a href="https://jiahao-ma.github.io/puzzles/" style="color:#000000;">Project website</a>, <a href="https://leiwangr.github.io/files/neurips25-puzzles-slides.pdf" style="color:#000000;">Slides</a>, <a href="https://leiwangr.github.io/files/neurips25-puzzles-poster.png" style="color:#000000;">Poster</a></td>
+			<td class="gsc_a_y"><span class="gsc_a_h gsc_a_hc gs_ibl">2025</span></td>
+		</tr>
+		<tr class="gsc_a_tr" style="background-color:#E5E4E2">
+			<td class="gsc_a_t"><a href="https://arxiv.org/pdf/2501.19160"><strong><span class="gsc_a_at">Physics-Informed Representation Alignment for Sparse Radio-Map Reconstruction</span></strong></a>
+				<div class="gs_gray">J Haozhe*, W Chen*, Z Huang*, <strong>L Wang</strong>, H Xiao, N Jia, K Wu, S Lai, B Tian, Y Yue</div>
+				<div class="gs_gray">ACM Multimedia (<strong>ACM-MM</strong>)</div>
+			</td>
+			<td class="gsc_a_c">Brave New Ideas Track<br>[<font color="red"><strong>A*</strong>, oral</font>]<br><a href="https://github.com/Hxxxz0/RMDM" style="color:#000000;">Code</a></td>
+			<td class="gsc_a_y"><span class="gsc_a_h gsc_a_hc gs_ibl">2025</span></td>
+		</tr>
+		<tr class="gsc_a_tr">
 			<td class="gsc_a_t"><a href="https://arxiv.org/abs/2505.12552"><strong><span class="gsc_a_at">FreqSelect: Frequency-Aware fMRI-to-Image Reconstruction</span></strong></a>
 				<div class="gs_gray">J Ye, <strong>L Wang</strong>$^\dagger$, MZ Hossain</div>
 				<div class="gs_gray">British Machine Vision Conference (<strong>BMVC</strong>)</div>
 			</td>
 			<td class="gsc_a_c">[<font color="red"><strong>A</strong></font>]<br><a href="https://leiwangr.github.io/files/bmvc25.pdf" style="color:#000000;">Main paper + Appendix</a></td>
+			<td class="gsc_a_y"><span class="gsc_a_h gsc_a_hc gs_ibl">2025</span></td>
+		</tr>
+		<tr class="gsc_a_tr" style="background-color:#E5E4E2">
+			<td class="gsc_a_t"><a href="https://www.arxiv.org/abs/2506.02452"><strong><span class="gsc_a_at">ANT: Adaptive Neural Temporal-Aware Text-to-Motion Model</span></strong></a>
+				<div class="gs_gray">W Chen*, K Yu*, J Haozhe*, K Yuan, Z Huang, B Tian, S Lai, H Xiao, E Zhang, <strong>L Wang</strong>, Y Yue</div>
+				<div class="gs_gray">ACM Multimedia (<strong>ACM-MM</strong>)</div>
+			</td>
+			<td class="gsc_a_c">[<font color="red"><strong>A*</strong></font>]<br><a href="https://github.com/CCSCovenant/ANT" style="color:#000000;">Code</a></td>
 			<td class="gsc_a_y"><span class="gsc_a_h gsc_a_hc gs_ibl">2025</span></td>
 		</tr>
 		<tr class="gsc_a_tr">
@@ -251,6 +339,14 @@ Conference rankings follow the [CORE 2023](https://portal.core.edu.au/conf-ranks
 				<div class="gs_gray">Asian Conference on Machine Learning (<strong>ACML</strong>), 591-606</div>
 			</td>
 			<td class="gsc_a_c">[<font color="red">Long presentation, <br>Conf. track: 20.11% accept.,<br>6.52% long pres.</font>]<br><a href="https://github.com/q1xiangchen/VMPs" style="color:#000000;">Code</a>, <a href="https://time.griffith.edu.au/paper-sites/motion-prompts/" style="color:#000000;">Project website</a>, <a href="https://leiwangr.github.io/files/u7227010_poster.png" style="color:#000000;">Poster</a></td>
+			<td class="gsc_a_y"><span class="gsc_a_h gsc_a_hc gs_ibl">2024</span></td>
+		</tr>
+		<tr class="gsc_a_tr" style="background-color:#E5E4E2">
+			<td class="gsc_a_t"><a href="https://arxiv.org/pdf/2405.01461"><strong><span class="gsc_a_at">SATO: Stable Text-to-Motion Framework</span></strong></a>
+				<div class="gs_gray">W Chen*, H Xiao*, E Zhang*, L Hu, <strong>L Wang</strong>, M Liu, C Chen</div>
+				<div class="gs_gray">ACM Multimedia (<strong>ACM-MM</strong>), 6989 - 6997</div>
+			</td>
+			<td class="gsc_a_c">[<font color="red"><strong>A*</strong></font>]<br><a href="https://github.com/sato-team/Stable-Text-to-motion-Framework" style="color:#000000;">Code</a>, <a href="https://sato-team.github.io/Stable-Text-to-Motion-Framework/" style="color:#000000;">Project website</a></td>
 			<td class="gsc_a_y"><span class="gsc_a_h gsc_a_hc gs_ibl">2024</span></td>
 		</tr>
 		<tr class="gsc_a_tr"> <!--  style="background-color:#E0FFFF" -->
@@ -294,19 +390,19 @@ Conference rankings follow the [CORE 2023](https://portal.core.edu.au/conf-ranks
 			<td class="gsc_a_y"><span class="gsc_a_h gsc_a_hc gs_ibl">2023</span></td>
 		</tr>
 		<tr class="gsc_a_tr" style="background-color:#E0FFFF">
-			<td class="gsc_a_t"><a href="https://openaccess.thecvf.com/content/ACCV2022/papers/Wang_Temporal-Viewpoint_Transportation_Plan_for_Skeletal_Few-shot_Action_Recognition_ACCV_2022_paper.pdf"><strong><span class="gsc_a_at">Temporal-Viewpoint Transportation Plan for Skeletal Few-shot Action Recognition</span></strong></a>
-				<div class="gs_gray"><strong>L Wang</strong>, P Koniusz</div>
-				<div class="gs_gray">Asian Conference on Computer Vision (ACCV), 307-326</div>
-			</td>
-			<td class="gsc_a_c">[<font color="red"><strong>B</strong>, oral, 4.9% acceptance rate, <br><strong>Best Student Paper Award</strong></font>]<br><a href="https://leiwangr.github.io/files/ACCV2022_Best Student Paper Award.pdf" style="color:#000000;">Award certificate</a><br><a href="https://github.com/LeiWangR/JEANIE" style="color:#000000;">Code</a>, Faster version: <a href="https://github.com/hibana2077/torchwarp" style="color:#000000;"> Torchwarp</a></td>
-			<td class="gsc_a_y"><span class="gsc_a_h gsc_a_hc gs_ibl">2022</span></td>
-		</tr>
-		<tr class="gsc_a_tr" style="background-color:#E0FFFF">
 			<td class="gsc_a_t"><a href="https://www.ecva.net/papers/eccv_2022/papers_ECCV/papers/136810174.pdf"><strong><span class="gsc_a_at">Uncertainty-DTW for Time Series and Sequences</span></strong></a>
 				<div class="gs_gray"><strong>L Wang</strong>, P Koniusz</div>
 				<div class="gs_gray">European Conference on Computer Vision (<strong>ECCV</strong>), 176-195</div>
 			</td>
 			<td class="gsc_a_c">[<font color="red"><strong>A*</strong>, oral, 2.7% acceptance rate</font>]<br><a href="https://github.com/LeiWangR/uDTW" style="color:#000000;">Code</a>, Faster version: <a href="https://github.com/hibana2077/torchwarp" style="color:#000000;"> Torchwarp</a></td>
+			<td class="gsc_a_y"><span class="gsc_a_h gsc_a_hc gs_ibl">2022</span></td>
+		</tr>
+		<tr class="gsc_a_tr" style="background-color:#E0FFFF">
+			<td class="gsc_a_t"><a href="https://openaccess.thecvf.com/content/ACCV2022/papers/Wang_Temporal-Viewpoint_Transportation_Plan_for_Skeletal_Few-shot_Action_Recognition_ACCV_2022_paper.pdf"><strong><span class="gsc_a_at">Temporal-Viewpoint Transportation Plan for Skeletal Few-shot Action Recognition</span></strong></a>
+				<div class="gs_gray"><strong>L Wang</strong>, P Koniusz</div>
+				<div class="gs_gray">Asian Conference on Computer Vision (ACCV), 307-326</div>
+			</td>
+			<td class="gsc_a_c">[<font color="red"><strong>B</strong>, oral, 4.9% acceptance rate, <br><strong>Best Student Paper Award</strong></font>]<br><a href="https://leiwangr.github.io/files/ACCV2022_Best Student Paper Award.pdf" style="color:#000000;">Award certificate</a><br><a href="https://github.com/LeiWangR/JEANIE" style="color:#000000;">Code</a>, Faster version: <a href="https://github.com/hibana2077/torchwarp" style="color:#000000;"> Torchwarp</a></td>
 			<td class="gsc_a_y"><span class="gsc_a_h gsc_a_hc gs_ibl">2022</span></td>
 		</tr>
 		<tr class="gsc_a_tr" style="background-color:#E0FFFF">
@@ -338,111 +434,15 @@ Conference rankings follow the [CORE 2023](https://portal.core.edu.au/conf-ranks
 
 </details>
 
-<details>
+<!-- <details>
   <summary>
     <strong>Additional conference papers</strong>
   </summary>
 
 <table id="gsc_a_t">
 	<tbody id="gsc_a_b">
-		<tr class="gsc_a_tr">
-			<td class="gsc_a_t"><a href="https://arxiv.org/pdf/2611.25575"><strong><span class="gsc_a_at">Trajectory-Calibrated Merging of Embodied Policies</span></strong></a>
-				<div class="gs_gray">W Chen, H Jin, L Yang, J Song, S Liang, <strong>L Wang</strong>, J Zhu, K Wang, Z Jin, H Jia, H Chu, S Lai, X Wang, Y Yue</div>
-				<div class="gs_gray">International Conference on Learning Representations (<strong>ICLR</strong>)</div>
-			</td>
-			<td class="gsc_a_c">[<font color="red"><strong>A*</strong></font>]<br><a href="https://github.com/velixjin/TCR-Merging" style="color:#000000;">Code</a>, <a href="https://velixjin.github.io/TCR-Merging/" style="color:#000000;">Project website</a></td>
-			<td class="gsc_a_y"><span class="gsc_a_h gsc_a_hc gs_ibl">2027</span></td>
-		</tr>
-		<tr class="gsc_a_tr">
-			<td class="gsc_a_t"><a href="https://arxiv.org/pdf/2609.33723"><strong><span class="gsc_a_at">GeoShrink: Accelerating Diffusion Transformers with Two Lines of Code</span></strong></a>
-				<div class="gs_gray">H Li, W Chen, S Liang, <strong>L Wang</strong>, B Tian, Y Yue</div>
-				<div class="gs_gray">International Conference on Learning Representations (<strong>ICLR</strong>)</div>
-			</td>
-			<td class="gsc_a_c">[<font color="red"><strong>A*</strong></font>]</td>
-			<td class="gsc_a_y"><span class="gsc_a_h gsc_a_hc gs_ibl">2027</span></td>
-		</tr>
-		<tr class="gsc_a_tr">
-			<td class="gsc_a_t"><a href="https://arxiv.org/abs/2604.23536"><strong><span class="gsc_a_at">Z$^2$-Sampling: Zero-Cost Zigzag Trajectories for Semantic Alignment in Diffusion Models</span></strong></a>
-				<div class="gs_gray">H Li, W Chen, S Liang, <strong>L Wang</strong>, K Yuan, Y Yue</div>
-				<div class="gs_gray">ACM Multimedia (<strong>ACM-MM</strong>)</div>
-			</td>
-			<td class="gsc_a_c">Main Track<br>[<font color="red"><strong>A*</strong></font>]</td>
-			<td class="gsc_a_y"><span class="gsc_a_h gsc_a_hc gs_ibl">2026</span></td>
-		</tr>
-		<tr class="gsc_a_tr">
-			<td class="gsc_a_t"><a href="https://arxiv.org/abs/2604.26503"><strong><span class="gsc_a_at">Delta Score Matters! Spatial Adaptive Multi Guidance in Diffusion Models</span></strong></a>
-				<div class="gs_gray">H Li*, W Chen*, <strong>L Wang</strong>, S Liang, B Tian, S Lai, Y Yue</div>
-				<div class="gs_gray">ACM Multimedia (<strong>ACM-MM</strong>)</div>
-			</td>
-			<td class="gsc_a_c">Brave New Ideas Track<br>[<font color="red"><strong>A*</strong>, oral</font>]</td>
-			<td class="gsc_a_y"><span class="gsc_a_h gsc_a_hc gs_ibl">2026</span></td>
-		</tr>
-		<tr class="gsc_a_tr">
-			<td class="gsc_a_t"><a href="https://arxiv.org/abs/2604.23540"><strong><span class="gsc_a_at">Oracle Noise: Faster Semantic Spherical Alignment for Interpretable Latent Optimization</span></strong></a>
-				<div class="gs_gray">H Li*, W Chen*, <strong>L Wang</strong>, S Liang, H Jia, Y Yue</div>
-				<div class="gs_gray">ACM Multimedia (<strong>ACM-MM</strong>)</div>
-			</td>
-			<td class="gsc_a_c">Brave New Ideas Track<br>[<font color="red"><strong>A*</strong></font>]</td>
-			<td class="gsc_a_y"><span class="gsc_a_h gsc_a_hc gs_ibl">2026</span></td>
-		</tr>
-		<tr class="gsc_a_tr" style="background-color:#E5E4E2">
-			<td class="gsc_a_t"><a href="https://arxiv.org/pdf/2501.18232"><strong><span class="gsc_a_at">Free-T2M: Frequency-Aware Coarse-to-Fine Text-to-Motion Generation</span></strong></a>
-				<div class="gs_gray">W Chen, H Jia, S Lai, <strong>L Wang</strong>, P Yin, S Liang, Y Lin, H Xiao, L Hu, Y Yue</div>
-				<div class="gs_gray">ACM Multimedia (<strong>ACM-MM</strong>)</div>
-			</td>
-			<td class="gsc_a_c">Brave New Ideas Track<br>[<font color="red"><strong>A*</strong></font>]<br><a href="https://github.com/Hxxxz0/Free-T2m" style="color:#000000;">Code</a></td>
-			<td class="gsc_a_y"><span class="gsc_a_h gsc_a_hc gs_ibl">2026</span></td>
-		</tr>
-		<tr class="gsc_a_tr">
-			<td class="gsc_a_t"><a href="https://arxiv.org/pdf/2607.18142"><strong><span class="gsc_a_at">O-VAD: Industrial Video Anomaly Detection through Object-Centric Tracking and Reasoning</span></strong></a>
-				<div class="gs_gray">M Yuan, Q Long, Q Wu, Z Li, Y Zhao, <strong>L Wang</strong>, Y Liu, M Xu</div>
-				<div class="gs_gray">European Conference on Computer Vision (<strong>ECCV</strong>)</div>
-			</td>
-			<td class="gsc_a_c">[<font color="red"><strong>A*</strong></font>]<br><a href="https://github.com/o-vad/O-VAD" style="color:#000000;">Code</a>, <a href="https://o-vad.github.io" style="color:#000000;">Project website</a>, <a href="https://leiwangr.github.io/files/eccv26-ovad.png" style="color:#000000;">Poster</a>, <a href="https://youtu.be/ov-dP6VvkUo" style="color:#000000;">Video</a></td>
-			<td class="gsc_a_y"><span class="gsc_a_h gsc_a_hc gs_ibl">2026</span></td>
-		</tr>
-		<tr class="gsc_a_tr">
-			<td class="gsc_a_t"><a href="https://arxiv.org/pdf/2605.20780"><strong><span class="gsc_a_at">Learning to Think in Physics: Breaking Shortcut Learning in Scientific Diffusion via Representation Alignment</span></strong></a>
-				<div class="gs_gray">H Jia, P Yin, W Chen, S Liang, <strong>L Wang</strong>, B Tian, X Wang, N Jia, Y Yue</div>
-				<div class="gs_gray">International Conference on Machine Learning (<strong>ICML</strong>)</div>
-			</td>
-			<td class="gsc_a_c">[<font color="red"><strong>A*</strong></font>]<br><a href="https://github.com/Hxxxz0/REPA-P" style="color:#000000;">Code</a></td>
-			<td class="gsc_a_y"><span class="gsc_a_h gsc_a_hc gs_ibl">2026</span></td>
-		</tr>
-		<tr class="gsc_a_tr">
-			<td class="gsc_a_t"><a href="https://arxiv.org/pdf/2506.23863"><strong><span class="gsc_a_at">Puzzles: Unbounded Video-Depth Augmentation for Scalable End-to-End 3D Reconstruction</span></strong></a>
-				<div class="gs_gray">J Ma, <strong>L Wang</strong>, M Liu, D Ahmedt-Aristizabal, C Nguyen</div>
-				<div class="gs_gray">Advances in Neural Information Processing Systems (<strong>NeurIPS</strong>)</div>
-			</td>
-			<td class="gsc_a_c">[<font color="red"><strong>A*</strong></font>]<br><a href="https://github.com/Jiahao-Ma/puzzles-code" style="color:#000000;">Code</a>, <a href="https://jiahao-ma.github.io/puzzles/" style="color:#000000;">Project website</a>, <a href="https://leiwangr.github.io/files/neurips25-puzzles-slides.pdf" style="color:#000000;">Slides</a>, <a href="https://leiwangr.github.io/files/neurips25-puzzles-poster.png" style="color:#000000;">Poster</a></td>
-			<td class="gsc_a_y"><span class="gsc_a_h gsc_a_hc gs_ibl">2025</span></td>
-		</tr>
-		<tr class="gsc_a_tr" style="background-color:#E5E4E2">
-			<td class="gsc_a_t"><a href="https://arxiv.org/pdf/2501.19160"><strong><span class="gsc_a_at">Physics-Informed Representation Alignment for Sparse Radio-Map Reconstruction</span></strong></a>
-				<div class="gs_gray">J Haozhe*, W Chen*, Z Huang*, <strong>L Wang</strong>, H Xiao, N Jia, K Wu, S Lai, B Tian, Y Yue</div>
-				<div class="gs_gray">ACM Multimedia (<strong>ACM-MM</strong>)</div>
-			</td>
-			<td class="gsc_a_c">Brave New Ideas Track<br>[<font color="red"><strong>A*</strong>, oral</font>]<br><a href="https://github.com/Hxxxz0/RMDM" style="color:#000000;">Code</a></td>
-			<td class="gsc_a_y"><span class="gsc_a_h gsc_a_hc gs_ibl">2025</span></td>
-		</tr>
-		<tr class="gsc_a_tr" style="background-color:#E5E4E2">
-			<td class="gsc_a_t"><a href="https://www.arxiv.org/abs/2506.02452"><strong><span class="gsc_a_at">ANT: Adaptive Neural Temporal-Aware Text-to-Motion Model</span></strong></a>
-				<div class="gs_gray">W Chen*, K Yu*, J Haozhe*, K Yuan, Z Huang, B Tian, S Lai, H Xiao, E Zhang, <strong>L Wang</strong>, Y Yue</div>
-				<div class="gs_gray">ACM Multimedia (<strong>ACM-MM</strong>)</div>
-			</td>
-			<td class="gsc_a_c">[<font color="red"><strong>A*</strong></font>]<br><a href="https://github.com/CCSCovenant/ANT" style="color:#000000;">Code</a></td>
-			<td class="gsc_a_y"><span class="gsc_a_h gsc_a_hc gs_ibl">2025</span></td>
-		</tr>
-		<tr class="gsc_a_tr" style="background-color:#E5E4E2">
-			<td class="gsc_a_t"><a href="https://arxiv.org/pdf/2405.01461"><strong><span class="gsc_a_at">SATO: Stable Text-to-Motion Framework</span></strong></a>
-				<div class="gs_gray">W Chen*, H Xiao*, E Zhang*, L Hu, <strong>L Wang</strong>, M Liu, C Chen</div>
-				<div class="gs_gray">ACM Multimedia (<strong>ACM-MM</strong>), 6989 - 6997</div>
-			</td>
-			<td class="gsc_a_c">[<font color="red"><strong>A*</strong></font>]<br><a href="https://github.com/sato-team/Stable-Text-to-motion-Framework" style="color:#000000;">Code</a>, <a href="https://sato-team.github.io/Stable-Text-to-Motion-Framework/" style="color:#000000;">Project website</a></td>
-			<td class="gsc_a_y"><span class="gsc_a_h gsc_a_hc gs_ibl">2024</span></td>
-		</tr>
 	</tbody>
-</table>
+</table> -->
 
 </details>
 
