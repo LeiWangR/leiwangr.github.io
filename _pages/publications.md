@@ -49,6 +49,14 @@ Journal impact factors follow the [Clarivate JCR 2023](https://jcr.clarivate.com
 <table id="gsc_a_t">
 	<tbody id="gsc_a_b">
 		<tr class="gsc_a_tr">
+			<td class="gsc_a_t"><a href="https://openreview.net/forum?id=edgZd6BVzx"><strong><span class="gsc_a_at">Behavior-Aligned Fine-Tuning without Extra Parameters</span></strong></a>
+				<div class="gs_gray">EK Tenagyei*, <strong>L Wang</strong>*, Y Gao, J Zhou, P Koniusz</div>
+				<div class="gs_gray">Pattern Recognition (<strong>PR</strong>)</div>
+			</td>
+			<td class="gsc_a_c">[<font color="red"><strong>IF: 9.1</strong></font>]<br><font color="red">Under major revision</font><br><a href="https://github.com/edwintenagyei367/BAFT" style="color:#000000;"> Code </a></td>
+			<td class="gsc_a_y"><span class="gsc_a_h gsc_a_hc gs_ibl">2026</span></td>
+	    </tr>
+		<tr class="gsc_a_tr">
 			<td class="gsc_a_t"><a href="https://arxiv.org/pdf/2509.09151"><strong><span class="gsc_a_at">A Dataset-Centric Survey of Video Understanding: Benchmark Characteristics, Architectural Evolution, and Future Directions</span></strong></a>
 				<div class="gs_gray"><strong>L Wang</strong>, SH Li, P Koniusz, Y Gao</div>
 				<div class="gs_gray"><strong>Artificial Intelligence Review</strong></div>
@@ -110,14 +118,6 @@ S Anwar, T Gedeon, <strong>L Wang</strong>$^\dagger$, Z Qin</div>
 <table>
 	<tbody id="gsc_a_b">
 	<tr class="gsc_a_tr">
-			<td class="gsc_a_t"><a href="https://openreview.net/forum?id=edgZd6BVzx"><strong><span class="gsc_a_at">Behavior-Aligned Fine-Tuning without Extra Parameters</span></strong></a>
-				<div class="gs_gray">EK Tenagyei*, <strong>L Wang</strong>*, Y Gao, J Zhou, P Koniusz</div>
-				<div class="gs_gray">Pattern Recognition (<strong>PR</strong>)</div>
-			</td>
-			<td class="gsc_a_c">[<font color="red"><strong>IF: 9.1</strong></font>]<br><font color="red">Under major revision</font><br><a href="https://github.com/edwintenagyei367/BAFT" style="color:#000000;"> Code </a></td>
-			<td class="gsc_a_y"><span class="gsc_a_h gsc_a_hc gs_ibl">2026</span></td>
-	</tr>
-	<tr class="gsc_a_tr">
 			<td class="gsc_a_t"><a href="https://ieeexplore.ieee.org/abstract/document/11408785"><strong><span class="gsc_a_at">Detecting Fake News Belief via Skin and Blood Flow Signals</span></strong></a>
 				<div class="gs_gray">G Nguyen, <strong>L Wang</strong>, Y Jiang, T Gedeon</div>
 				<div class="gs_gray">IEEE Access</div>
@@ -157,22 +157,6 @@ Conference rankings follow the [CORE 2023](https://portal.core.edu.au/conf-ranks
 
 <table id="gsc_a_t">
 	<tbody id="gsc_a_b">
-		<tr class="gsc_a_tr">
-			<td class="gsc_a_t"><a href="https://arxiv.org/pdf/2611.25575"><strong><span class="gsc_a_at">Trajectory-Calibrated Merging of Embodied Policies</span></strong></a>
-				<div class="gs_gray">W Chen, H Jin, L Yang, J Song, S Liang, <strong>L Wang</strong>, J Zhu, K Wang, Z Jin, H Jia, H Chu, S Lai, X Wang, Y Yue</div>
-				<div class="gs_gray">International Conference on Learning Representations (<strong>ICLR</strong>)</div>
-			</td>
-			<td class="gsc_a_c">[<font color="red"><strong>A*</strong></font>]<br><a href="https://github.com/velixjin/TCR-Merging" style="color:#000000;">Code</a>, <a href="https://velixjin.github.io/TCR-Merging/" style="color:#000000;">Project website</a></td>
-			<td class="gsc_a_y"><span class="gsc_a_h gsc_a_hc gs_ibl">2027</span></td>
-		</tr>
-		<tr class="gsc_a_tr">
-			<td class="gsc_a_t"><a href="https://arxiv.org/pdf/2609.33723"><strong><span class="gsc_a_at">GeoShrink: Accelerating Diffusion Transformers with Two Lines of Code</span></strong></a>
-				<div class="gs_gray">H Li, W Chen, S Liang, <strong>L Wang</strong>, B Tian, Y Yue</div>
-				<div class="gs_gray">International Conference on Learning Representations (<strong>ICLR</strong>)</div>
-			</td>
-			<td class="gsc_a_c">[<font color="red"><strong>A*</strong></font>]</td>
-			<td class="gsc_a_y"><span class="gsc_a_h gsc_a_hc gs_ibl">2027</span></td>
-		</tr>
 		<tr class="gsc_a_tr">
 			<td class="gsc_a_t"><a href="https://arxiv.org/pdf/2612.11311"><strong><span class="gsc_a_at">Motion Prior Conditioning for Visual Trajectory Forecasting</span></strong></a>
 				<div class="gs_gray">J Zhang*, <strong>L Wang</strong>*, Y Gao, J Zhou</div>
@@ -361,6 +345,22 @@ Conference rankings follow the [CORE 2023](https://portal.core.edu.au/conf-ranks
 
 <table id="gsc_a_t">
 	<tbody id="gsc_a_b">
+		<tr class="gsc_a_tr">
+			<td class="gsc_a_t"><a href="https://arxiv.org/pdf/2611.25575"><strong><span class="gsc_a_at">Trajectory-Calibrated Merging of Embodied Policies</span></strong></a>
+				<div class="gs_gray">W Chen, H Jin, L Yang, J Song, S Liang, <strong>L Wang</strong>, J Zhu, K Wang, Z Jin, H Jia, H Chu, S Lai, X Wang, Y Yue</div>
+				<div class="gs_gray">International Conference on Learning Representations (<strong>ICLR</strong>)</div>
+			</td>
+			<td class="gsc_a_c">[<font color="red"><strong>A*</strong></font>]<br><a href="https://github.com/velixjin/TCR-Merging" style="color:#000000;">Code</a>, <a href="https://velixjin.github.io/TCR-Merging/" style="color:#000000;">Project website</a></td>
+			<td class="gsc_a_y"><span class="gsc_a_h gsc_a_hc gs_ibl">2027</span></td>
+		</tr>
+		<tr class="gsc_a_tr">
+			<td class="gsc_a_t"><a href="https://arxiv.org/pdf/2609.33723"><strong><span class="gsc_a_at">GeoShrink: Accelerating Diffusion Transformers with Two Lines of Code</span></strong></a>
+				<div class="gs_gray">H Li, W Chen, S Liang, <strong>L Wang</strong>, B Tian, Y Yue</div>
+				<div class="gs_gray">International Conference on Learning Representations (<strong>ICLR</strong>)</div>
+			</td>
+			<td class="gsc_a_c">[<font color="red"><strong>A*</strong></font>]</td>
+			<td class="gsc_a_y"><span class="gsc_a_h gsc_a_hc gs_ibl">2027</span></td>
+		</tr>
 		<tr class="gsc_a_tr">
 			<td class="gsc_a_t"><a href="https://arxiv.org/abs/2604.23536"><strong><span class="gsc_a_at">Z$^2$-Sampling: Zero-Cost Zigzag Trajectories for Semantic Alignment in Diffusion Models</span></strong></a>
 				<div class="gs_gray">H Li, W Chen, S Liang, <strong>L Wang</strong>, K Yuan, Y Yue</div>
