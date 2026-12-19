@@ -43,6 +43,7 @@ I am also working to bridge the gap between academic research and industry resea
   <ul>
     <li style="list-style-type:none;">
     <ul>
+      <li> <font color="red">I am serving as an <strong>Area Chair</strong> for ACM Multimedia 2027</font></li>
       <li> <font color="red"><strong>Two</strong> papers have been accepted at <strong>ICLR 2027</strong></font></li>
       <li> <font color="red">One paper has been accepted for publication in <strong>Artificial Intelligence Review</strong></font></li>
       <li> <font color="red">One paper has been accepted at <strong>AAAI 2027</strong></font></li>
