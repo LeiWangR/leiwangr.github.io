@@ -31,7 +31,7 @@ Please visit my [TIME Lab project page](https://time.griffith.edu.au/about/) for
 
 <h2>Student Project</h2>
 
-<h3>Project 11: 2026/27 Sciences Summer Research Program <font color="red">[Upcoming/Ongoing]</font></h3>
+<h3>Project 11: 2026/27 Sciences Summer Research Program <font color="red">[Ongoing]</font></h3>
 
 Griffith University’s Sciences Summer Research Program supports current Griffith University Sciences students undertaking an 8–12 week research project during Trimester 3, 2026. Eligible students include second-, third- or fourth-year undergraduate students and postgraduate master’s students considering the dissertation pathway, subject to the program’s academic and enrolment requirements.
 
@@ -93,7 +93,7 @@ Application Review Process:
 
 **Update**: One PhD position has now been awarded to [Jingxi Zhang](https://scholar.google.com/citations?user=w-ck4k4AAAAJ&hl=en), who will join the ARC Research Hub & Griffith University research program. The MPhil opportunity will be developed in conjunction with the 2026/27 Sciences Summer Research Program (see my *Project 11*), providing a potential pathway for students interested in pursuing an MPhil.
 
-<h3>Project 8: TIME Lab Research Internship at Griffith<font color="red"> [Ongoing]</font></h3>
+<h3>Project 8: TIME Lab Research Internship at Griffith<font color="red"> [Completed]</font></h3>
 
 We are offering an on-site research internship at TIME Lab, Griffith University.
 
