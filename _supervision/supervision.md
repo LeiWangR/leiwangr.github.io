@@ -40,20 +40,19 @@ As part of my role at Griffith University, specifically through the TIME@ARC Hub
   * [Xi Zhou](https://scholar.google.com/citations?user=lhjKFmsAAAAJ&hl=en), *Doctoral candidate*@Griffith, 2026/10/05 – <font color="blue">present</font>
   * [Xu Han](https://scholar.google.com/citations?user=ZtxlPc0AAAAJ&hl=en) (1 x <strong>arXiv preprint</strong>), *Doctoral candidate*@Griffith, 2026/08/28 – <font color="blue">present</font>
   * [Wangshu Cai](https://scholar.google.com/citations?user=MRG0wLIAAAAJ&hl=en) (1 x <font color="red"><strong>WACV'27</strong> oral</font>), *Doctoral candidate*@Griffith, 2026/03/25 – <font color="blue">present</font>
-  * Rongchang Wang, Project title: *Appliance of vision-based action recognition in dental surgical training*, *Doctoral candidate*@Griffith, 2025/12/08 – <font color="blue">present</font>
-  * [Edwin Kwadwo Tenagyei](https://scholar.google.de/citations?user=VoIFrp7h-tIC&hl=en) (1 x <font color="red"><strong>ECCV'26</strong></font>, 1 x <font color="red">WWW Companion'26 oral</font>, 1 x <strong>arXiv preprint</strong>), TIME Lab internal research project, *Doctoral candidate*@Griffith&ARC Hub, 2025/05/30 – <font color="blue">present</font>
 
-* Remote PhD candidates:
+* Visiting PhD candidates:
   * [Zhicheng Zhang](https://qzzhang3.github.io/ZhichengPW/) (1 x <font color="red">WWW Companion'26 oral</font> (<font color="red"><strong>Best Paper Award</strong></font>), 2 x <strong>arXiv preprint</strong>), TIME Lab internal research project, *Doctoral candidate*@UNSW Canberra, 2025/10/10 – <font color="blue">present</font>
-
-* Remote Research Trainee:
-  * [Arpit Sharma](https://sites.google.com/cmrit.ac.in/arpitsharma) (1 x <font color="red">WWW Companion'26 oral</font>), TIME Lab internal research project, *Master's Student*@Christ University, 2025/12/07 – <font color="blue">present</font>
 
 <h2>Completed Supervision</h2>
 
 I have successfully supervised more than ten final-year research students, including master’s, honours, and interns, most of whom have produced arXiv preprints or publications in leading conferences such as ICLR, NeurIPS, and ICML. Their research spans video understanding, temporal modeling, and trustworthy AI. <font color="blue">First appointment following supervision noted.</font>
 
+* Former PhD students (**secondary supervision**, TIME@ARC Hub&Griffith):
+  * [Edwin Kwadwo Tenagyei](https://scholar.google.de/citations?user=VoIFrp7h-tIC&hl=en) (1 x <font color="red"><strong>ECCV'26</strong></font>, 1 x <font color="red">WWW Companion'26 oral</font>, 1 x <strong>arXiv preprint</strong>), TIME Lab internal research project, *Doctoral candidate*@Griffith&ARC Hub, 2025/05/30 – 2026/05/29
+
 * Former research assistants (**primary supervision**, TIME@ARC Hub&Griffith):
+  * [Arpit Sharma](https://sites.google.com/cmrit.ac.in/arpitsharma) (1 x <font color="red">WWW Companion'26 oral</font>), TIME Lab internal research project, *Master's Student*@Christ University, 2025/12/07 – 2026/03/06
   * Wenxiang Diao (1 x <font color="red"><strong>ICML'26 spotlight</strong></font>, 1 x <strong>arXiv preprint</strong>), Project title: *Ultra‑Fine‑Grained Visual Categorization*, *Master's Student*@UNSW Sydney, 2025/05/26 – 2025/11/25
   * Ankur Singh, Project title: *Adapting TrackNetV4 for Egocentric Vision*, *Bachelor Student*@ANU, 2025/10/08 – 2025/11/15
   * [Xi Ding](https://darcyddx.github.io) (1 x <font color="red"><strong>ICLR'26</strong></font>, 1 x <font color="red"><strong>AAAI'26</strong></font>, 1 x <font color="red"><strong>NeurIPS'25</strong></font>, recipient of the <font color="red"><strong>NeurIPS 2025 Scholar Award</strong></font>, 1 x <strong>arXiv preprint</strong>), Project title: *When Features Reflect Predictions*, *Master's Student*@ANU, 2025/03/17 – 2025/11/16, <font color="blue">Research Internship at CMU (QS #52 globally)</font>
