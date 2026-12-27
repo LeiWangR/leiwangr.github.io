@@ -56,6 +56,14 @@ Journal impact factors follow the [Clarivate JCR 2023](https://jcr.clarivate.com
 			<td class="gsc_a_c">[<font color="red"><strong>IF: 9.1</strong></font>]<br><font color="red">Under major revision</font><br><a href="https://github.com/edwintenagyei367/BAFT" style="color:#000000;"> Code </a></td>
 			<td class="gsc_a_y"><span class="gsc_a_h gsc_a_hc gs_ibl">2026</span></td>
 	    </tr>
+    <tr class="gsc_a_tr">
+			<td class="gsc_a_t"><a href="https://arxiv.org/pdf/2605.25119"><strong><span class="gsc_a_at">Trust-Aware Joint Feature-Prediction Discrepancy for Robust Domain Adaptation</span></strong></a>
+				<div class="gs_gray">X Ding*, <strong>L Wang</strong>*, SH Li, Y Gao</div>
+				<div class="gs_gray">IEEE Transactions on Pattern Analysis and Machine Intelligence (<strong>TPAMI</strong>)</div>
+			</td>
+			<td class="gsc_a_c">[<strong><font color="red">IF: 20.8</font></strong>]<br><a href="https://github.com/hibana2077/jfpd" style="color:#000000;">Code</a></td>
+			<td class="gsc_a_y"><span class="gsc_a_h gsc_a_hc gs_ibl">2026</span></td>
+		</tr>
 		<tr class="gsc_a_tr">
 			<td class="gsc_a_t"><a href="https://arxiv.org/pdf/2509.09151"><strong><span class="gsc_a_at">A Dataset-Centric Survey of Video Understanding: Benchmark Characteristics, Architectural Evolution, and Future Directions</span></strong></a>
 				<div class="gs_gray"><strong>L Wang</strong>, SH Li, P Koniusz, Y Gao</div>
@@ -696,14 +704,6 @@ Please note that arXiv papers have not been peer-reviewed and should be consider
 				<div class="gs_gray">arXiv preprint arXiv:2605.25488</div>
 			</td>
 			<td class="gsc_a_c">Research report.</td>
-			<td class="gsc_a_y"><span class="gsc_a_h gsc_a_hc gs_ibl">2026</span></td>
-		</tr>
-		<tr class="gsc_a_tr">
-			<td class="gsc_a_t"><a href="https://arxiv.org/pdf/2605.25119"><strong><span class="gsc_a_at">Trust-Aware Joint Feature-Prediction Discrepancy for Robust Domain Adaptation</span></strong></a>
-				<div class="gs_gray">X Ding*, <strong>L Wang</strong>*, SH Li, Y Gao</div>
-				<div class="gs_gray">arXiv preprint arXiv:2605.25119</div>
-			</td>
-			<td class="gsc_a_c">Research report. [<a href="https://github.com/hibana2077/jfpd" style="color:#000000;">Code</a>]</td>
 			<td class="gsc_a_y"><span class="gsc_a_h gsc_a_hc gs_ibl">2026</span></td>
 		</tr>
 		<tr class="gsc_a_tr">
